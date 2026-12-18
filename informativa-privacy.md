@@ -1,16 +1,17 @@
 # Informativa Privacy — S.A.N.E. Italia
 **Ai sensi del Regolamento UE 2016/679 (GDPR)**
 
-*Versione 1.0 — Aprile 2026*
+*Versione 1.1 — Dicembre 2026*
 
 ---
 
 ## 1. Titolare del Trattamento
 
-**S.A.N.E. Italia**
-Patrick Orlando & Serafina Cardaci
+**DAOP – Dove Andiamo Oggi Papi APS**, l'associazione che promuove il progetto S.A.N.E. Italia
 Via Capannina 10, 15067 Novi Ligure (AL)
-Email: patrick.orlando86@gmail.com
+Codice fiscale: 92039380065
+Email: info@sane-italia.it
+Sito: [www.daop.it](https://www.daop.it)
 
 ---
 
@@ -70,7 +71,7 @@ I dati sono trattati con strumenti elettronici tramite la piattaforma **Supabase
 ## 6. Comunicazione e Diffusione dei Dati
 
 ### 6.1 Soggetti autorizzati
-I dati sono accessibili esclusivamente a Patrick Orlando e Serafina Cardaci in qualità di titolari, e ai responsabili tecnici del sistema.
+I dati sono accessibili esclusivamente alle persone autorizzate dal Titolare (la responsabile scientifica Serafina Cardaci e il responsabile tecnico Patrick Orlando) e ai responsabili tecnici del sistema.
 
 ### 6.2 Dati aggregati per ricerca
 Con il consenso esplicito del Biologo, i dati operativi aggregati (mai nominali) possono essere utilizzati per:
@@ -98,7 +99,7 @@ Ai sensi degli artt. 15-22 GDPR, il Biologo ha diritto di:
 - **Opposizione** — opporsi al trattamento per legittimo interesse
 - **Revoca del consenso** — revocare in qualsiasi momento i consensi facoltativi, senza pregiudizio per i trattamenti già effettuati
 
-Per esercitare i propri diritti: **patrick.orlando86@gmail.com**
+Per esercitare i propri diritti: **info@sane-italia.it**
 
 Il Biologo ha inoltre il diritto di proporre reclamo al **Garante per la Protezione dei Dati Personali** (www.garanteprivacy.it).
 
@@ -132,13 +133,13 @@ La presente Informativa può essere aggiornata periodicamente. Modifiche sostanz
 
 ## 11. Data Protection Officer (DPO)
 
-S.A.N.E. Italia non ha nominato un Data Protection Officer in quanto l'organizzazione non supera i 250 dipendenti e il trattamento non rientra nelle categorie che rendono obbligatoria la nomina ai sensi dell'art. 37 GDPR.
+Il Titolare non ha nominato un Data Protection Officer in quanto l'organizzazione non supera i 250 dipendenti e il trattamento non rientra nelle categorie che rendono obbligatoria la nomina ai sensi dell'art. 37 GDPR.
 
 Per qualsiasi richiesta relativa al trattamento dei dati personali, il punto di contatto diretto è:
 
-**Patrick Orlando**
+**DAOP – Dove Andiamo Oggi Papi APS — Progetto S.A.N.E. Italia**
 Via Capannina 10, 15067 Novi Ligure (AL)
-Email: patrick.orlando86@gmail.com
+Email: info@sane-italia.it
 
 ---
 

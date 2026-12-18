@@ -1,13 +1,13 @@
 # Termini di Servizio — S.A.N.E. Italia
 **Portale Biologi Certificati**
 
-*Versione 1.1 — Aprile 2026*
+*Versione 1.2 — Dicembre 2026*
 
 ---
 
 ## 1. Definizioni
 
-- **S.A.N.E. Italia**: il programma di educazione alimentare nelle scuole, sviluppato e gestito da Patrick Orlando e Serafina Cardaci, con sede provvisoria in Via Capannina 10, 15067 Novi Ligure (AL).
+- **S.A.N.E. Italia**: il programma di educazione alimentare nelle scuole ideato da Patrick Orlando e Serafina Cardaci e promosso da DAOP – Dove Andiamo Oggi Papi APS (di seguito «DAOP»), Via Capannina 10, 15067 Novi Ligure (AL), codice fiscale 92039380065, che gestisce il Portale.
 - **Portale**: la piattaforma digitale accessibile all'indirizzo del sito ufficiale S.A.N.E. Italia, riservata ai Biologi Certificati.
 - **Biologo**: il professionista iscritto all'Ordine dei Biologi che accede al Portale previo accettazione dei presenti Termini.
 - **Licenza**: il contratto di utilizzo del Portale, a tempo determinato, concessa a ciascun Biologo.
@@ -84,7 +84,7 @@ Il Biologo si impegna a:
 
 ## 6. Proprietà Intellettuale
 
-6.1 Il Portale, il programma S.A.N.E. Italia, il gioco "Il Piatto Sano" e tutti i materiali didattici associati sono di proprietà esclusiva di Patrick Orlando e Serafina Cardaci.
+6.1 Il Portale, il programma S.A.N.E. Italia, il gioco "Il Piatto Sano" e tutti i materiali didattici associati sono di proprietà esclusiva di Patrick Orlando e Serafina Cardaci, che ne concedono l'uso a DAOP per il progetto S.A.N.E. Italia.
 
 6.2 Il Biologo non acquisisce alcun diritto di proprietà intellettuale sull'utilizzo del Portale o dei materiali.
 
@@ -134,10 +134,9 @@ I presenti Termini sono regolati dalla legge italiana. Per qualsiasi controversi
 
 Per qualsiasi comunicazione relativa ai presenti Termini:
 
-**S.A.N.E. Italia**
-Patrick Orlando & Serafina Cardaci
+**DAOP – Dove Andiamo Oggi Papi APS — Progetto S.A.N.E. Italia**
 Via Capannina 10, 15067 Novi Ligure (AL)
-Email: patrick.orlando86@gmail.com
+Email: info@sane-italia.it
 
 ---
 

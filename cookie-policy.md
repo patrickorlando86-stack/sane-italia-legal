@@ -1,7 +1,7 @@
 # Cookie Policy — S.A.N.E. Italia
 **Portale Biologi Certificati**
 
-*Versione 1.0 — Aprile 2026*
+*Versione 1.1 — Dicembre 2026*
 
 ---
 
@@ -57,9 +57,9 @@ La presente Cookie Policy può essere aggiornata in seguito a modifiche tecniche
 
 Per qualsiasi informazione sui cookie e sul trattamento dei dati:
 
-**S.A.N.E. Italia**
-Patrick Orlando & Serafina Cardaci
-Email: patrick.orlando86@gmail.com
+**DAOP – Dove Andiamo Oggi Papi APS — Progetto S.A.N.E. Italia**
+Via Capannina 10, 15067 Novi Ligure (AL)
+Email: info@sane-italia.it
 
 ---
 
